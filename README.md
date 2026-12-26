@@ -48,7 +48,13 @@
 <p>错觉连通 · 机关乘坐 · 原创音乐</p>
 <p><a href="https://github.com/zzugbb/Seemingly">仓库 ↗</a> · <a href="https://zzugbb.github.io/Seemingly/">在线游玩 ↗</a> · <a href="https://github.com/zzugbb/Seemingly#项目演示">演示视频 ↗</a></p>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://zzugbb.github.io/Goldfleck/"><img src="asset/goldfleck.svg" width="100%" alt="Goldfleck 碎金：纸带音乐盒、园区办公楼、液冷机房与冷机的概念配图"></a>
+<h3><a href="https://github.com/zzugbb/Goldfleck">Goldfleck</a></h3>
+<p><strong>碎金 · 产品设计与开发参考集</strong></p>
+<p>交互样板 · 数字孪生 · 模型复用</p>
+<p><a href="https://github.com/zzugbb/Goldfleck">仓库 ↗</a> · <a href="https://zzugbb.github.io/Goldfleck/">在线体验 ↗</a> · <a href="https://github.com/zzugbb/Goldfleck#项目演示">演示视频 ↗</a></p>
+</td>
 </tr>
 </table>
 
